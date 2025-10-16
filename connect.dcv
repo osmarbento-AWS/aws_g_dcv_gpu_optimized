@@ -1,0 +1,8 @@
+[connect]
+host=ec2-15-228-93-116.sa-east-1.compute.amazonaws.com
+port=8443
+web-port=8443
+user=Administrator
+
+[version]
+format=1.0
