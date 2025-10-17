@@ -4,8 +4,8 @@ Quick deployment guide for setting up vMix on AWS G5.4xlarge instances in the SÃ
 
 ## What's Included
 
-- **vmix_g5_saopaulo_setup.md** - Complete installation guide with optimized GPU performance
-- **connect.dcv** - NICE DCV connection file template
+- **[vmix_g5_saopaulo_setup.md](./vmix_g5_saopaulo_setup.md)** - Complete installation guide with optimized GPU performance
+- **[connect.dcv](./connect.dcv)** - NICE DCV connection file template
 
 ## Overview
 
@@ -18,9 +18,9 @@ This repository provides a streamlined setup process for running vMix video prod
 
 ## Quick Start
 
-1. Launch G5.4xlarge instance in sa-east-1 with Windows Server 2022
-2. Follow the step-by-step guide in `vmix_g5_saopaulo_setup.md`
-3. Use `connect.dcv` template for client connections
+1. Launch G5.4xlarge instance in sa-east-1 with Windows Server 2025
+2. Follow the step-by-step guide in **[vmix_g5_saopaulo_setup.md](./vmix_g5_saopaulo_setup.md)**
+3. Use **[connect.dcv](./connect.dcv)** template for client connections
 
 ## Requirements
 
@@ -33,6 +33,6 @@ This repository provides a streamlined setup process for running vMix video prod
 - **Instance Type**: g5.4xlarge (NVIDIA A10G GPU, 24GB VRAM)
 - **Storage**: 500GB gp3 with 3000 IOPS
 - **Region**: sa-east-1 (SÃ£o Paulo)
-- **OS**: Windows Server 2022
+- **OS**: Windows Server 2025
 
 Perfect for professional video production, live streaming, and real-time video processing workloads.
